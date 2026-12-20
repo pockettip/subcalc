@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pockettip.github.io/subcalc/sitemap.xml
